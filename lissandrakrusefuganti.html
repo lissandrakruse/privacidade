@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lissandra Kruse Fuganti | Dossier de Autoridade & Engenharia Sênior</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00d2ff; --amazon: #ff9900; --gold: #fbbf24; --cyber: #10b981;
+            --data: #06b6d4; --health: #ec4899; --bio: #8b5cf6;
+            --dark: #020617; --card: rgba(30, 41, 59, 0.6); --text: #f1f5f9;
+            --ibm: #0066ff; --coursera: #2a73cc;
+        }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: var(--dark); color: var(--text); margin: 0; 
+            background-image: radial-gradient(circle at 50% -20%, #1e293b 0%, #020617 80%);
+            background-attachment: fixed;
+        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        .header-nav { 
+            position: sticky; top: 0; background: rgba(2, 6, 23, 0.85); backdrop-filter: blur(15px); 
+            border-bottom: 1px solid rgba(255,255,255,0.05); padding: 20px; display: flex; 
+            justify-content: center; gap: 30px; z-index: 1000; flex-wrap: wrap;
+        }
+        .header-nav a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.8rem; display: flex; align-items: center; gap: 8px; opacity: 0.7; transition: 0.3s; }
+        .header-nav a:hover { opacity: 1; color: var(--primary); }
+
+        .hero { padding: 80px 0 40px; text-align: center; }
+        h1 { font-size: 4.5rem; margin: 0; font-weight: 800; letter-spacing: -3px; background: linear-gradient(to right, #fff, var(--primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        .section-header { display: flex; align-items: center; gap: 20px; margin: 60px 0 30px; }
+        .section-header h2 { font-size: 1.8rem; font-weight: 800; text-transform: uppercase; margin: 0; }
+        .section-header .line { flex-grow: 1; height: 1px; background: linear-gradient(to right, var(--primary), transparent); opacity: 0.2; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; }
+        .card { background: var(--card); border: 1px solid rgba(255,255,255,0.05); border-radius: 24px; padding: 35px; transition: 0.4s; position: relative; }
+        .card:hover { transform: translateY(-8px); border-color: var(--primary); background: rgba(255,255,255,0.08); }
+
+        .btn-link { 
+            display: flex; align-items: center; gap: 10px; background: var(--primary); 
+            color: var(--dark); padding: 12px 20px; border-radius: 12px; text-decoration: none; 
+            font-weight: 800; margin-top: 20px; font-size: 0.85rem; transition: 0.3s; width: 100%; justify-content: center;
+            box-sizing: border-box;
+        }
+        .btn-link:hover { filter: brightness(1.1); transform: scale(1.02); }
+
+        .cert-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-top: 20px; }
+        .cert-list a { font-size: 0.75rem; color: var(--primary); text-decoration: none; opacity: 0.8; border: 1px solid rgba(0, 210, 255, 0.2); padding: 8px; border-radius: 8px; text-align: center; transition: 0.3s; }
+        .cert-list a:hover { background: rgba(0, 210, 255, 0.1); opacity: 1; }
+
+        .education-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .edu-card { padding: 25px; background: rgba(255,255,255,0.03); border-radius: 16px; border-left: 4px solid var(--cyber); transition: 0.3s; }
+        .edu-card:hover { background: rgba(255,255,255,0.08); transform: translateX(5px); }
+        .edu-card h4 { margin: 0 0 8px 0; font-size: 1.1rem; }
+        .edu-card p { margin: 5px 0; font-size: 0.9rem; opacity: 0.8; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; letter-spacing: -1px; }
+            .section-header h2 { font-size: 1.2rem; }
+            .section-header { margin: 40px 0 20px; }
+            .header-nav { gap: 15px; padding: 15px; }
+            .card { padding: 20px; }
+            .btn-link { padding: 10px 15px; font-size: 0.75rem; }
+            .grid { gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="header-nav">
+    <a href="https://www.linkedin.com/in/lissandra-fuganti-45a04b113/" target="_blank"><i data-lucide="linkedin"></i> PROFISSIONAL</a>
+    <a href="https://www.amazon.com.br/stores/author/B0DJ95156W" target="_blank"><i data-lucide="shopping-bag"></i> LIVROS & APPS</a>
+    <a href="mailto:t7426541@gmail.com"><i data-lucide="mail"></i> CONTATO</a>
+</nav>
+
+<header class="hero container">
+    <span style="color: var(--gold); font-weight: 800; letter-spacing: 5px; text-transform: uppercase; font-size: 0.8rem;">Engenharia de Software • Cybersecurity • Análise de Dados</span>
+    <h1>Lissandra Kruse Fuganti</h1>
+    <p style="font-size: 1.2rem; opacity: 0.9; max-width: 800px; margin: 30px auto; text-align: center; line-height: 1.8;">
+        Especialista multidisciplinar com <strong>22 anos de trajetória sênior</strong>. Formada pela <strong>UTFPR</strong> (1ª turma de Informática), com especialização internacional pela <strong>IBM</strong> e formação complementar em <strong>Ciência de Dados</strong>.
+    </p>
+</header>
+
+<main class="container">
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Ecosistema de Ativos Digitais</h2>
+            <div class="line"></div>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <i data-lucide="book-open" style="color: var(--amazon); width: 35px; height: 35px; margin-bottom: 20px;"></i>
+                <h3>Author Store Amazon</h3>
+                <p>Aceda a todas as obras publicadas sobre Ransomware, Perícia Judicial e Cibersegurança.</p>
+                <a href="https://www.amazon.com.br/s?k=Lissandra+kruse+Fuganti&i=stripbooks&__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=WXH3YGXO2FW9&sprefix=lissandra+kruse+fuganti%2Cstripbooks%2C186&ref=nb_sb_noss" target="_blank" class="btn-link" style="background: var(--amazon); color: black;">
+                    <i data-lucide="book"></i> VISITAR LIVRARIA
+                </a>
+            </div>
+
+            <div class="card">
+                <i data-lucide="mic" style="color: var(--primary); width: 35px; height: 35px; margin-bottom: 20px;"></i>
+                <h3>Skills Alexa</h3>
+                <p>Aplicações de voz integradas ao ecossistema Alexa para automação e engajamento.</p>
+                <a href="https://www.amazon.com.br/s?k=lissandra+kruse+fuganti&i=alexa-skills" target="_blank" class="btn-link">
+                    <i data-lucide="external-link"></i> VER SKILLS
+                </a>
+            </div>
+
+            <div class="card">
+                <i data-lucide="smartphone" style="color: var(--cyber); width: 35px; height: 35px; margin-bottom: 20px;"></i>
+                <h3>Apps Android</h3>
+                <p>Soluções mobile publicadas na Amazon Appstore focadas em produtividade.</p>
+                <a href="https://www.amazon.com.br/s?k=lissandra+kruse+fuganti&i=mobile-apps" target="_blank" class="btn-link" style="background: var(--cyber); color: white;">
+                    <i data-lucide="play"></i> VER APPS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Formação Acadêmica & Pioneirismo</h2>
+            <div class="line"></div>
+        </div>
+        <div class="education-grid">
+            <div class="edu-card" style="border-left-color: var(--gold);">
+                <i data-lucide="graduation-cap" style="color: var(--gold); width: 24px; margin-bottom: 12px;"></i>
+                <h4>Tecnologia em Informática</h4>
+                <p><strong>UTFPR Ponta Grossa</strong></p>
+                <p style="font-size: 0.8rem; color: var(--gold); font-weight: 600;">🌟 Primeira Turma da Universidade</p>
+                <p>Ênfase em Sistemas de Informação • Membro fundador do programa</p>
+            </div>
+
+            <div class="edu-card" style="border-left-color: var(--ibm);">
+                <i data-lucide="shield-check" style="color: var(--ibm); width: 24px; margin-bottom: 12px;"></i>
+                <h4>Engenharia & Cybersecurity</h4>
+                <p><strong>Pós-Graduação Internacional (IBM)</strong></p>
+                <p>Cibersegurança • Análise de Ameaças • Infraestrutura Crítica</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Dossiê de Certificações & Credenciais</h2>
+            <div class="line"></div>
+        </div>
+        <div class="grid">
+            <div class="card" style="border-top: 4px solid var(--ibm);">
+                <i data-lucide="shield-check" style="color: var(--ibm); width: 30px; margin-bottom: 10px;"></i>
+                <h3>Pós-Graduação & IBM</h3>
+                <p style="font-size: 0.9rem; opacity: 0.85; margin-bottom: 15px;">Certificações internacionais em Cibersegurança e Análise de Vulnerabilidades.</p>
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <a href="https://www.credly.com/badges/c5b60043-6cfd-4189-90f9-f79b6fbab8d4" target="_blank" class="btn-link" style="background: var(--ibm); color: white;">IBM CREDLY 1</a>
+                    <a href="https://www.credly.com/badges/5b5bfb80-46b5-43bc-85ac-6171d22d11fe" target="_blank" class="btn-link" style="background: var(--ibm); color: white; margin-top: 0;">IBM CREDLY 2</a>
+                    <a href="https://www.credly.com/badges/2a8ab70c-5b46-4f21-9f69-2f07db5aec9a" target="_blank" class="btn-link" style="background: var(--ibm); color: white; margin-top: 0;">IBM CREDLY 3</a>
+                </div>
+            </div>
+
+            <div class="card" style="border-top: 4px solid var(--coursera);">
+                <i data-lucide="graduation-cap" style="color: var(--coursera); width: 30px; margin-bottom: 10px;"></i>
+                <h3>Coursera Specialization</h3>
+                <p style="font-size: 0.9rem; opacity: 0.85; margin-bottom: 15px;">IBM Cybersecurity Analyst - Especialização completa com 7 certificados.</p>
+                <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/M6LXHZN4AM3S" target="_blank" class="btn-link" style="background: var(--coursera); color: white;">VER ESPECIALIZAÇÃO</a>
+                <div class="cert-list">
+                    <a href="https://www.coursera.org/account/accomplishments/certificate/AL4JAR7CQ4JD" target="_blank">Cert 1</a>
+                    <a href="https://www.coursera.org/account/accomplishments/certificate/VFWKZ8EHQWPZ" target="_blank">Cert 2</a>
+                    <a href="https://www.coursera.org/account/accomplishments/certificate/BYTVSUZQHZ22" target="_blank">Cert 3</a>
+                    <a href="https://www.coursera.org/account/accomplishments/certificate/ULQMVXU6JXQ2" target="_blank">Cert 4</a>
+                    <a href="https://www.coursera.org/account/accomplishments/certificate/FJUXHMU43K89" target="_blank">Cert 5</a>
+                    <a href="https://www.coursera.org/account/accomplishments/certificate/U8NGYV9VKC7S" target="_blank">Cert 6</a>
+                    <a href="https://www.coursera.org/account/accomplishments/certificate/Z3CQFW7MEKKP" target="_blank">Cert 7</a>
+                </div>
+            </div>
+
+            <div class="card" style="border-top: 4px solid var(--gold);">
+                <i data-lucide="gavel" style="color: var(--gold); width: 30px; margin-bottom: 10px;"></i>
+                <h3>Perícia & Técnico de Redes</h3>
+                <p style="font-size: 0.9rem; opacity: 0.85; margin-bottom: 15px;">Certificações em Perícia Judicial, redes avançadas e sistemas autónomos.</p>
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <a href="https://www.linkedin.com/posts/lissandra-fuganti-45a04b113_certificado-activity-6943203277912088576-2rL0?utm_source=share&utm_medium=member_desktop" target="_blank" class="btn-link" style="background: var(--gold); color: black;">CERTIFICADO PERÍCIA</a>
+                    <a href="https://www.linkedin.com/posts/lissandra-fuganti-45a04b113_conclu%C3%AD-o-curso-de-t%C3%A9cnico-de-redes-do-leonardo-activity-6898294605729927168-0Qfj?utm_source=share&utm_medium=member_desktop" target="_blank" class="btn-link" style="background: var(--cyber); color: white; margin-top: 0;">TÉCNICO DE REDES</a>
+                    <a href="https://www.linkedin.com/posts/lissandra-fuganti-45a04b113_curso-de-bcop-de-sistemas-autonomos-de-redes-activity-6896572754473402368-owk6?utm_source=share&utm_medium=member_desktop" target="_blank" class="btn-link" style="background: var(--ibm); color: white; margin-top: 0;">BCOP SISTEMAS AUTÓNOMOS</a>
+                    <a href="https://www.linkedin.com/posts/lissandra-fuganti-45a04b113_devops-activity-6985315346354196480-6iSM?utm_source=share&utm_medium=member_desktop" target="_blank" class="btn-link" style="background: var(--primary); color: var(--dark); margin-top: 0;">DEVOPS</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Publicações & Pesquisa</h2>
+            <div class="line"></div>
+        </div>
+        <div class="grid">
+            <div class="card" style="border-top: 4px solid var(--gold);">
+                <i data-lucide="file-text" style="color: var(--gold); width: 30px; margin-bottom: 10px;"></i>
+                <h3>Educação Digital Precursora</h3>
+                <p style="font-size: 0.9rem; opacity: 0.85; margin-bottom: 15px;">Artigo em Santo (2004) sobre Educação Digital Precursora com Análise em UML, publicado em congresso internacional.</p>
+                <p style="font-size: 0.85rem; opacity: 0.7;"><strong>ITA • 2004</strong><br>Análise de Modelagem UML • Educação Tecnológica</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Competências Técnicas</h2>
+            <div class="line"></div>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <i data-lucide="code" style="color: var(--ibm); width: 32px; margin-bottom: 15px;"></i>
+                <h3>Linguagens & Frameworks</h3>
+                <p>Python • R • Java • C • C# • C++ • JavaScript • TypeScript • SQL • PHP • HTML/CSS • React Native • Android • UML • Docker • Kubernetes</p>
+            </div>
+            <div class="card">
+                <i data-lucide="shield" style="color: var(--cyber); width: 32px; margin-bottom: 15px;"></i>
+                <h3>Segurança & Infraestrutura</h3>
+                <p>Análise Forense • Perícia Digital • Resposta a Incidentes • Arquitetura de Redes Críticas</p>
+            </div>
+            <div class="card">
+                <i data-lucide="database" style="color: var(--data); width: 32px; margin-bottom: 15px;"></i>
+                <h3>Análise & BI</h3>
+                <p>Machine Learning • Big Data • Business Intelligence • Visualização de Dados</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Expertise Multidisciplinar</h2>
+            <div class="line"></div>
+        </div>
+        <div class="grid">
+            <div class="card" style="border-top: 4px solid var(--cyber);">
+                <i data-lucide="shield-alert" style="color: var(--cyber); width: 32px; margin-bottom: 15px;"></i>
+                <h3>Cibersegurança & Perícia Digital</h3>
+                <p>Análise Forense • Resposta a Incidentes • BGP/OSPF • Arquitetura de Redes Críticas • Auditoria de Segurança • Perícia Judicial Digital</p>
+            </div>
+
+            <div class="card" style="border-top: 4px solid var(--data);">
+                <i data-lucide="trending-up" style="color: var(--data); width: 32px; margin-bottom: 15px;"></i>
+                <h3>Ciência de Dados & IA</h3>
+                <p>Machine Learning • Análise Preditiva • Python & R • Visualização de Dados • Business Intelligence • Big Data Analytics</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer style="text-align: center; padding: 60px 20px; opacity: 0.4; font-size: 0.85rem;">
+    Lissandra Kruse Fuganti • Engenharia Sênior • Ciência de Dados • Ponta Grossa, PR
+</footer>
+
+<script>lucide.createIcons();</script>
+</body>
+</html>
