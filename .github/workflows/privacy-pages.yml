@@ -1,0 +1,36 @@
+name: Publish app privacy pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - privacidade-circulo-do-bem.html
+      - '.pages-legacy/**'
+      - '.github/workflows/privacy-pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: privacy-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - name: Stage only the existing public pages and the app policy
+        run: |
+          mkdir -p _site/assets/css
+          cp -- .pages-legacy/index.html _site/index.html
+          cp -- .pages-legacy/privacidade.html _site/privacidade.html
+          cp -- .pages-legacy/assets/css/style.css _site/assets/css/style.css
+          cp -- privacidade-circulo-do-bem.html _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
